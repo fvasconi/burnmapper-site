@@ -46,8 +46,10 @@ burn location, burn depth, TBSA, mapping information and case timestamps.
 
 <p>
 In the current version, case information is stored locally on the user's
-iPhone. The native iOS database uses encrypted local storage, and the
-encryption key is protected using the iOS Keychain.
+iPhone. Burn Mapper does not transmit case information to its own servers.
+Data remains inside the app's storage on the device and is protected by the
+iOS operating system's built-in security mechanisms. The app does not use
+additional database encryption beyond what the iOS platform provides.
 </p>
 
 <h2>4. No transmission of clinical case information</h2>
@@ -71,7 +73,18 @@ or cross-app tracking.
 No account or login is required to use Burn Mapper.
 </p>
 
-<h2>7. Deletion of information</h2>
+<h2>7. Subscription</h2>
+
+<p>
+Burn Mapper offers a subscription to access all features. Purchases and
+renewals are processed by Apple through the App Store using StoreKit. Burn
+Mapper does not receive or store your payment information. The app uses only
+the subscription entitlement status provided by Apple to control access. A
+minimal local cache of this status may be kept on the device so the app works
+offline.
+</p>
+
+<h2>8. Deletion of information</h2>
 
 <p>
 Users can delete saved cases using the functionality provided within the
@@ -80,7 +93,7 @@ application removes the application's local data from the device, subject
 to the device's operating-system behavior and any device-level backups.
 </p>
 
-<h2>8. Future changes</h2>
+<h2>9. Future changes</h2>
 
 <p>
 If future versions introduce cloud synchronization, external sharing,
@@ -89,7 +102,7 @@ Policy and the corresponding App Store privacy disclosures will be updated
 before those features are released.
 </p>
 
-<h2>9. Support and privacy questions</h2>
+<h2>10. Support and privacy questions</h2>
 
 <p>
 For support or privacy questions, please visit the
